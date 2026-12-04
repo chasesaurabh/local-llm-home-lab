@@ -2,6 +2,8 @@
 
 Code and synthetic fixtures for the second edition of *The Local LLM Home Lab*. The code release is **v1.0.0**, tagged **book-edition-02-v1.0.0**; code versions and book edition numbers are separate. The second edition is available on Amazon: [Kindle](https://www.amazon.com/dp/B0HPRPRCTL) and [paperback](https://www.amazon.com/dp/B0HPRFZVQW).
 
+**Considering a GPU upgrade?** [Test a local model on the computer you already own](docs/ollama-before-you-buy.md). Score its answer and measure the wait before deciding what to buy.
+
 Repository: https://github.com/chasesaurabh/local-llm-home-lab
 
 Book-matched release: https://github.com/chasesaurabh/local-llm-home-lab/releases/tag/book-edition-02-v1.0.0
